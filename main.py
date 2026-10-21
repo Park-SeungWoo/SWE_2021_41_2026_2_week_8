@@ -26,7 +26,7 @@ def sum_of_squares_of_even(even_int_list: List[int]) -> int:
     ist.
     """
     # TODO: Implement sum_of_squares_of_even
-    pass
+    return sum(n**2 for n in even_int_list)
 
 
 # Main function
